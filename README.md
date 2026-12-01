@@ -1,5 +1,7 @@
 # بنی — وب‌سایت استودیو دیجیتال
 
+**نسخه آنلاین:** [beni-studio-ten.vercel.app](https://beni-studio-ten.vercel.app)
+
 یک وب‌سایت فارسی و راست‌چین برای استودیو دیجیتال «بنی»؛ ساخته‌شده با React، TypeScript و Vite. طراحی واکنش‌گرا است و فرم شروع پروژه با Supabase و سیاست‌های امن Row Level Security کار می‌کند.
 
 ## امکانات
